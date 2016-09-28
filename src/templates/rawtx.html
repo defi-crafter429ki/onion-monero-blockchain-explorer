@@ -135,22 +135,24 @@
         <h4 style="font-size: 15px; margin: 0px">(no javascript - no cookies - no web analytics trackers - no images - open sourced)</h4>
     </div>
 
-
     {{^testnet}}
-        <div class="center">
-            <form action="/checkandpush" method="post" style="width:100%; margin-top:15px" class="style-1">
-                Paste base64 encoded, signed transaction data here<br/>
-                <textarea name="rawtxdata" rows="20" cols="80"></textarea>
-                <br/>
-                <input type="submit" name="action" value="check">
-                &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;
-                &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;
-                <input type="submit" name="action" value="push">
-            </form>
-        </div>
+
     {{/testnet}}
     {{#testnet}}
 
     {{/testnet}}
+
+    <div class="center">
+        <form action="/checkandpush" method="post" style="width:100%; margin-top:15px" class="style-1">
+            Paste base64 encoded, signed transaction data here<br/>
+            <textarea name="rawtxdata" rows="20" cols="80"></textarea>
+            <br/>
+            <input type="submit" name="action" value="check">
+            &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;
+            &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;
+            <input type="submit" name="action" value="push">
+        </form>
+    </div>
+
 
 </div>
